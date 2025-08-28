@@ -1,8 +1,10 @@
 ## NextJS Firebase File Uploader
 
 ```bash
-npm run dev
-# or
+### Install Package
+yarn
+
+### Start Dev Server
 yarn dev
 ```
 ## GCloud Storage Secret Key Format
